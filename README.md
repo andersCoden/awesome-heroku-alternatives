@@ -16,6 +16,7 @@ providers where you deploy apps without managing servers or Kubernetes.
 - [Sevalla](https://sevalla.com) — PaaS for deploying applications and databases.
 - [Upsun](https://upsun.com) — European PaaS (formerly Platform.sh) for app deployment and hosting.
 - [Vercel](https://vercel.com) — frontend cloud for deploying web applications.
+- [ZepRun](https://zeprun.dev) — Docker app hosting in Germany with PostgreSQL, MySQL and Redis; deploy from GitHub, a ZIP file, a Docker image or an AI agent over MCP, with a free plan.
 - [Zerops](https://zerops.io) — developer platform for deploying apps and services.
 
 ## Choosing one
