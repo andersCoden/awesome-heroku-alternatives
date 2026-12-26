@@ -6,6 +6,7 @@ providers where you deploy apps without managing servers or Kubernetes.
 ## Platforms
 
 - [Clever Cloud](https://www.clever-cloud.com/) — European PaaS with managed databases and object storage.
+- [DeployVera](https://deployvera.com) — managed container hosting that deploys apps from a Git repository, with PostgreSQL and fixed-price paid plans.
 - [Dorca Cloud](https://dorca.dev) — German PaaS, deploy apps from your terminal, Git, SDK or MCP to a live URL in ~3 minutes; no Git or Kubernetes required, EU/GDPR hosting, from €6/month with starting credit and no card required.
 - [Fly.io](https://fly.io) — global app platform that runs your code close to users.
 - [Koyeb](https://www.koyeb.com) — PaaS and serverless platform for apps, APIs and AI workloads.
